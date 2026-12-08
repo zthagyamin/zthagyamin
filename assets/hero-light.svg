@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="900" height="228" role="img" aria-labelledby="hero-title-light hero-desc-light">
+  <title id="hero-title-light">zthagyamin — GitHub Profile Banner</title>
+  <desc id="hero-desc-light">CS student at Macau University of Science and Technology building multi-agent IDE tools, local-first learning systems, and interactive web workflows.</desc>
+  
+    <style>
+      .pulse-ring {
+        transform-origin: 58px 40px;
+        animation: pulseRing 2.6s ease-out infinite;
+      }
+      @keyframes pulseRing {
+        0% { opacity: 0.55; transform: scale(1); }
+        75% { opacity: 0; transform: scale(2.1); }
+        100% { opacity: 0; transform: scale(2.1); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring { animation: none; opacity: 0.25; }
+      }
+    </style>
+  <defs>
+    <radialGradient id="heroGlow-light" cx="82%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#0969da" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linkGrad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="dotGrid-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#afb8c1" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="227" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="226" rx="15.5" fill="url(#dotGrid-light)" opacity="0.45"/>
+  <rect x="1" y="1" width="898" height="226" rx="15.5" fill="url(#heroGlow-light)"/>
+
+  <!-- Status pill -->
+  <rect x="42" y="28" width="136" height="24" rx="12" fill="#dafbe1" stroke="#94d3a2" stroke-width="1"/>
+  <circle class="pulse-ring" cx="58" cy="40" r="4" fill="#1a7f37"/>
+  <circle cx="58" cy="40" r="3.5" fill="#1a7f37"/>
+  <text x="70" y="43.8" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#1a7f37">ACTIVE · MACAU</text>
+
+  <!-- Identity -->
+  <text x="42" y="96" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="38" font-weight="700" letter-spacing="-0.8" fill="#1f2328">zthagyamin</text>
+  <text x="42" y="124" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="15.5" font-weight="600" fill="#0969da">CS @ Macau University of Science and Technology</text>
+  <text x="42" y="152" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="400" fill="#32383f">Building multi-agent IDE tools, local-first learning systems, and interactive web workflows.</text>
+
+  <!-- Bottom micro-tags -->
+  <g><rect x="42" y="178" width="142" height="24" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/><text x="113.0" y="193.8" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#32383f">Multi-Agent Systems</text></g>
+  <g><rect x="192" y="178" width="136" height="24" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/><text x="260.0" y="193.8" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#32383f">MCP &amp; IDE Tooling</text></g>
+  <g><rect x="336" y="178" width="136" height="24" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/><text x="404.0" y="193.8" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#32383f">Full-Stack / WebGL</text></g>
+
+  <!-- Right orchestration vector illustration (x=590..864) -->
+  <g transform="translate(0,0)">
+    <rect x="598" y="26" width="268" height="176" rx="14" fill="#ffffff" stroke="#d8dee4" stroke-width="1" opacity="0.88"/>
+    <circle cx="662" cy="114" r="42" fill="#ddf4ff" opacity="0.65"/>
+    <circle cx="662" cy="114" r="56" fill="none" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Curved links from Orchestrator (662, 114) to IDE (792, 56), Web (804, 114), Mobile (792, 172) -->
+    <path d="M 696 100 C 734 86, 744 58, 768 56" fill="none" stroke="url(#linkGrad-light)" stroke-width="1.6"/>
+    <path d="M 702 114 L 768 114" fill="none" stroke="url(#linkGrad-light)" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <path d="M 696 128 C 734 142, 744 170, 768 172" fill="none" stroke="url(#linkGrad-light)" stroke-width="1.6"/>
+
+    <!-- Signal nodes on links -->
+    <circle cx="734" cy="79" r="3" fill="#0284c7"/>
+    <circle cx="735" cy="114" r="3" fill="#1a7f37"/>
+    <circle cx="734" cy="149" r="3" fill="#0969da"/>
+
+    <!-- Central hub -->
+    <rect x="616" y="92" width="92" height="44" rx="10" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+    <circle cx="629" cy="108" r="3" fill="#1a7f37"/>
+    <text x="637" y="111.5" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10" font-weight="600" fill="#1f2328">Orchestrator</text>
+    <text x="628" y="126.5" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="9.5" fill="#57606a">MCP · SSE</text>
+
+    <!-- Satellite nodes -->
+    <g>
+      <rect x="768" y="40" width="80" height="32" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="781" cy="56" r="3" fill="#0969da"/>
+      <text x="791" y="59.5" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" font-weight="600" fill="#1f2328">IDE</text>
+    </g>
+    <g>
+      <rect x="768" y="98" width="80" height="32" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="781" cy="114" r="3" fill="#0284c7"/>
+      <text x="791" y="117.5" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" font-weight="600" fill="#1f2328">Web</text>
+    </g>
+    <g>
+      <rect x="768" y="156" width="80" height="32" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="781" cy="172" r="3" fill="#1a7f37"/>
+      <text x="791" y="175.5" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" font-weight="600" fill="#1f2328">Mobile</text>
+    </g>
+  </g>
+</svg>

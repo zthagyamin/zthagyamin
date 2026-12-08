@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 116" width="900" height="116" role="img" aria-labelledby="stack-title-dark stack-desc-dark">
+  <title id="stack-title-dark">Focus &amp; Toolkit</title>
+  <desc id="stack-desc-dark">Languages, AI and systems tools, and web and workflow stack.</desc>
+  <rect x="0.5" y="0.5" width="899" height="115" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+  <line x1="300" y1="20" x2="300" y2="96" stroke="#262c36" stroke-width="1"/>
+  <line x1="600" y1="20" x2="600" y2="96" stroke="#262c36" stroke-width="1"/>
+
+  <!-- Column 1 -->
+  <text x="28" y="36" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#58a6ff">LANGUAGES</text>
+  <text x="28" y="64" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" font-weight="600" fill="#f0f6fc">TypeScript · JavaScript</text>
+  <text x="28" y="88" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" fill="#8b949e">Python · Kotlin</text>
+
+  <!-- Column 2 -->
+  <text x="328" y="36" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#3fb950">AI &amp; SYSTEMS</text>
+  <text x="328" y="64" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" font-weight="600" fill="#f0f6fc">Multi-Agent Workflows · MCP</text>
+  <text x="328" y="88" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" fill="#8b949e">Node.js · Electron · PyTorch / ONNX</text>
+
+  <!-- Column 3 -->
+  <text x="628" y="36" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#38bdf8">WEB &amp; WORKFLOW</text>
+  <text x="628" y="64" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" font-weight="600" fill="#f0f6fc">Web / PWA · Three.js / WebGL</text>
+  <text x="628" y="88" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" fill="#8b949e">Obsidian · Git Worktrees</text>
+</svg>
